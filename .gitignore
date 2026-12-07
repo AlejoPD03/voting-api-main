@@ -1,0 +1,22 @@
+# Variables de entorno y secretos (NUNCA subir a GitHub)
+.env
+*.env
+!.env.example
+
+# Backend Java / Maven
+target/
+.mvn/
+*.jar
+*.war
+
+# Frontend React / Vite
+node_modules/
+dist/
+.vite/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
